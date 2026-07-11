@@ -1,0 +1,11 @@
+- name: Configure Local Machine
+  hosts: localhost
+
+  become: true
+
+  roles:
+    - update
+    - packages
+    - git
+    - directories
+    - bash

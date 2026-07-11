@@ -1,0 +1,16 @@
+- name: Install packages
+  apt:
+    name:
+      - git
+      - curl
+      - wget
+      - vim
+      - python3
+      - python3-pip
+      - jq
+      - ripgrep
+      - nmap
+      - ffuf
+      - tree
+      - unzip
+    state: present

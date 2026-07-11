@@ -1,0 +1,13 @@
+- name: Add aliases to bashrc
+  blockinfile:
+    path: "{{ ansible_env.HOME }}/.bashrc"
+
+    marker: "# {mark} ANSIBLE MANAGED"
+
+    block: |
+
+      alias ll='ls -lah'
+      alias update='sudo apt update && sudo apt upgrade -y'
+      alias gs='git status'
+      alias gp='git pull'
+      alias cls='clear'

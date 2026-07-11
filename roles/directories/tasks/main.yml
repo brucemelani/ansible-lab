@@ -1,0 +1,13 @@
+- name: Create project directories
+  file:
+    path: "{{ item }}"
+    state: directory
+    owner: "{{ ansible_user_id }}"
+    mode: '0755'
+
+  loop:
+    - "{{ ansible_env.HOME }}/Projects"
+    - "{{ ansible_env.HOME }}/Projects/AWS"
+    - "{{ ansible_env.HOME }}/Projects/Ansible"
+    - "{{ ansible_env.HOME }}/Projects/Python"
+    - "{{ ansible_env.HOME }}/Projects/BugBounty"
